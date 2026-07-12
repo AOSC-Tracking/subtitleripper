@@ -26,6 +26,7 @@
 #include "subtitle2pgm.h"
 #include <string.h>
 #include <unistd.h>  
+#include <stdlib.h>
 
 #ifdef _HAVE_LIB_PPM_
 #include <netpbm/ppm.h>
