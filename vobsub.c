@@ -18,7 +18,7 @@
  * Some code freely inspired from VobSub <URL:http://vobsub.edensrising.com>,
  * with kind permission from Gabest <gabest@freemail.hu>
  */
-/* #define HAVE_GETLINE */
+#define HAVE_GETLINE
 #include <ctype.h>
 #include <errno.h>
 #include <stdio.h>
