@@ -28,7 +28,7 @@
 #include <unistd.h>  
 
 #ifdef _HAVE_LIB_PPM_
-#include <ppm.h>
+#include <netpbm/ppm.h>
 #endif
 
 #define READ_BUF_SIZE (64*1024)

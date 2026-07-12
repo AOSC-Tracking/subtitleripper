@@ -37,7 +37,7 @@ Revision:
 #endif
 
 #ifdef _HAVE_LIB_PPM_
-#include <ppm.h>
+#include <netpbm/ppm.h>
 #endif
 
 #ifdef _HAVE_PNG_
